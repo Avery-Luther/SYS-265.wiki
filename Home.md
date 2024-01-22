@@ -11,3 +11,4 @@ Welcome to my SYS-265 Tech Journal! Here are the high level topics covered by th
 * Troubleshooting!
 
 # Labs and assignments:
+* [[Lab 0 Routing and Windows]]
