@@ -1,0 +1,1 @@
+This week I was assigned to add the Linux systems to my network and configure SNMP on the firewall and all of the servers. 
