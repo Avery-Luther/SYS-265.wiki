@@ -35,3 +35,8 @@ Open a web browser on another machine, and go to http://ServerIpOrDomainName:You
 
 ## Step Four: Profit
 With Mongo, you can create modify and delete databases. What you do with these databases is up to you! Have fun.
+
+## Sources:
+* https://hub.docker.com/_/mongo/ MongoDB docker hub page
+* https://hub.docker.com/_/mongo-express/ Mongo Express docker hub page
+* https://github.com/mongo-express/mongo-express-docker Mongo Express Github
