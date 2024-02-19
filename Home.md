@@ -15,6 +15,7 @@ Welcome to my SYS-265 Tech Journal! Here are the high level topics covered by th
 * [[Lab 1 Network Management]]
 * [[Project 1 Network Management (Cacti)]] 
 * [[Lab 2 Docker]]
+* [[Docker Project]]
 
 # New Tools
 * [[SNMP]]
