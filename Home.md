@@ -16,6 +16,7 @@ Welcome to my SYS-265 Tech Journal! Here are the high level topics covered by th
 * [[Project 1 Network Management (Cacti)]] 
 * [[Lab 2 Docker]]
 * [[Docker Project: MongoDB with Mongo-Express]]
+* [[Lab 3 Git and Scripting to Secure SSH]]
 
 # New Tools
 * [[SNMP]]
