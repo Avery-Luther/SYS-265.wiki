@@ -17,6 +17,7 @@ Welcome to my SYS-265 Tech Journal! Here are the high level topics covered by th
 * [[Lab 2 Docker]]
 * [[Docker Project: MongoDB with Mongo-Express]]
 * [[Lab 3 Git and Scripting to Secure SSH]]
+* [[Lab 4 Automation With Ansible]]
 
 # New Tools
 * [[SNMP]]
